@@ -1,4 +1,5 @@
-## Sample State
+## Frontend Routes and Components
+
 * `/`
   * `Feed`
     * `DreamsIndexItem`
