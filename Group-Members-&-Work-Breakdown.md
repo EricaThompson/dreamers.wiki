@@ -2,7 +2,7 @@
 
 ### Accomplished Before Day 1
 * Completed MERN tutorials - All Team Members
-* Set up database - Alan
+* Set up database -
 * Write proposal Readme and planned work for the week -
 * Implement user authorization on database backend - 
 
