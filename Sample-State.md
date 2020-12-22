@@ -1,4 +1,4 @@
-Sample State
+## Sample State
 * `/`
   * `Feed`
     * `DreamsIndexItem`
@@ -19,6 +19,8 @@ Sample State
   * `Create dream/goal btns`
   * `User Feed`
     * `DreamsIndexItem`
+* `/users/:userId/edit`
+  * `EditUser (modal? individual boxes?)`
 * `/dreams/:dreamId`
   * `DreamContainer`
   * `CommentsContainer`
@@ -31,6 +33,8 @@ Sample State
   * `DreamHeader`
   * `CommentsForm`
 * `/comments/:commentId/new (or /dreams/:dreamId/comments/:commentId/new)`
+  * `CommentsForm`
+* `/comments/:commentId/edit (or /dreams/:dreamId/comments/:commentId/edit)`
   * `CommentsForm`
 * `/tags/:tagId`
   * `TagContainer`
