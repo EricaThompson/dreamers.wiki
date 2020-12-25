@@ -1,5 +1,5 @@
 ## Functionality
-Dreamers will be able to register for a new account, log in to that account, update their bio, CRUD dreams, CRUD goals, and connect with other dreamers.
+Dreamers app will be able to register for a new account, log in to that account, update their bio, CRUD dreams, CRUD goals, and connect with other dreamers.
 
 ## MVPs
 
