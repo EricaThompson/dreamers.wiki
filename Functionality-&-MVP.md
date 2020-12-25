@@ -5,8 +5,8 @@ Dreamers app will be able to register for a new account, log in to that account,
 
 ### **1. Dreamer Authentication** --_(1 Day Backend, 12/28/20)_
 
-- [ ] Sign up, Log in, Log out
-- [ ] Demo dreamer login
+- [ ] Sign up, log in, log out
+- [ ] Demo dreamer log in
 
 ### **2. Dreamer interface** --_(1.5 Day Frontend, 12/29/20)_
 
