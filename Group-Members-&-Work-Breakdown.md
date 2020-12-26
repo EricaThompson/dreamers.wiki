@@ -1,30 +1,66 @@
 [Cindy Li](https://github.com/cindy803), [Josh Kohane](https://github.com/joshkohane), [Alan Dai](https://github.com/AlanDai), [Erica Thompson](https://github.com/EricaThompson)
 
-### Accomplished Before Day 1
-* Completed MERN tutorials - All Team Members
-* Set up database -
-* Write proposal Readme and planned work for the week -
-* Implement user authorization on database backend - 
+# Accomplished Before Day 1
+* Complete MERN Twitter clone - All team members
+* Create wireframes & component planning - Josh
+* Write proposal Readme and planned work for the week - Erica
+* Build skeleton React site - Cindy
+* Set up database, dreamer auth - Alan
+
+# Day 1 - (12/28/20)
+### Frontend
+* Complete sign up, log in views - Josh 
+* Complete feed of followed Dreamers - Josh & Cindy/Erica
+### Backend
+* Start CRUD Dreams - Alan
+### Integration
+* Connect user auth to frontend - All team members
+* Connect React app to database - All team members
+* Test sign up, log in, log out, demo user - Cindy/Erica
 
 
-### Day 1
-* Build skeleton React site -
-* Build login view - 
+# Day 2 - (12/29/20)
+### Frontend
+* Complete tabs for different feeds - Josh & Cindy/Erica
+* Complete modal for dream input - Josh & Cindy/Erica
+### Backend
+* Finish CRUD dreams - Alan & Cindy/Erica
+* Start CRUD Comments - Alan & Cindy/Erica
+### Integration
+* Connect CRUD dreams - Josh & Alan
+* Test CRUD dreams/tabs - All team members
 
-### Day 2
-* Connect user auth to frontend - 
-* Connect React app to database - 
+# Day 3 - (12/30/20)
+### Frontend
+* Complete comments on Dreams - Josh & Cindy/Erica
+* Complete self-filling tags - Josh
+### Backend
+* Complete self-filling tags - Alan & Cindy/Erica
+* Complete subject search - Alan
+### Integration
+* Connect tags & testing - All team members
 
-### Day 3
-* Run tests -
 
-### Day 4
-* Make seed/demo data for demo user -
+# Day 4 - (12/31/20)
+### Frontend
+* Complete tag search - Josh
+* Start threads - Josh Cindy/Erica
+### Backend
+* Complete tag search - Alan
+* Complete threads - Alan & Cindy/Erica
+### Integration
+* Make seed/demo data for demo user - Cindy/Erica
+* Connect tag search & testing  - All team members
 
-### Day 5
-* Add search capability
-* Complete production README.md - 
-* Refine design/CSS -
+# Weekend - (1/1/21 - 1/4/21)
+### Frontend
+* Complete threads - Josh & Cindy/Erica
+* Refine design/CSS - All team members
+### Backend
+* Follow, like - Alan & Cindy/Erica
+### Integration
+* Connect threads, follow, like - All team members
 * Finish testing and debugging - All team members
+* Complete production README.md - Erica
 
 
