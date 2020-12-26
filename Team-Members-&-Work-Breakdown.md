@@ -19,6 +19,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Create wireframes, component planning, sample state - Josh
 * Write background, overview, functionality, planned workweek - Erica
 * Build skeleton React site - Cindy
+* Deploy site to Heroku - Erica
 * Set up database, dreamer auth - Alan
 
 
