@@ -1,7 +1,11 @@
 # Dreamers 🌌
 Dreamers is a mobile-first web application that allows users to journal their dreams and goals privately or socially.
 
-## Background and Overview
+
+***
+
+
+## Background & Overview
 
 C.S. Lewis once said, “You are never too old to set another goal or to dream a new dream.” But what is a fleeting dream that isn’t shared or connected to others?
 
