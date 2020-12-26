@@ -1,7 +1,10 @@
-[Josh Kohane](https://github.com/joshkohane) - Frontend Lead
-[Alan Dai](https://github.com/AlanDai) - Backend Lead
-[Cindy Li](https://github.com/cindy803) - Frontend/Backend Flex
-[Erica Thompson](https://github.com/EricaThompson) - Team Lead
+[Josh Kohane](https://github.com/joshkohane) - _Frontend Lead_
+
+[Alan Dai](https://github.com/AlanDai) - _Backend Lead_
+
+[Cindy Li](https://github.com/cindy803) - _Frontend/Backend Flex_
+
+[Erica Thompson](https://github.com/EricaThompson) - _Team Lead_
 
 # Accomplished Before Day 1
 * Complete MERN Twitter clone - All team members
