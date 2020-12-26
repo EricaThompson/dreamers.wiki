@@ -9,4 +9,4 @@ Welcome to the Dreamers wiki! 🌌
 * [Sample State](https://github.com/EricaThompson/dreamers/wiki/Sample-State)
 * [Team Members & Work Breakdown](https://github.com/EricaThompson/dreamers/wiki/Team-Members-&-Work-Breakdown)
 * [Technologies & Technical Challenges](https://github.com/EricaThompson/dreamers/wiki/Technologies-&-Technical-Challenges)
-* [Wireframes](https://whimsical.com/dreamers-MWsiWFqDoMM9iabAMz6YKY)
+* [Wireframes](https://github.com/EricaThompson/dreamers/wiki/Wireframes)
