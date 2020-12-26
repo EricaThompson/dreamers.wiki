@@ -66,5 +66,12 @@ _- Visiting other profiles_
 _- Friending_
 _- Ordering by likes_
 
-### **7. Readme** --_(1 Day, 1/3/21)_
+### **7. README** --_(1 Day, 1/3/21)_
 - [ ] Complete README
+
+### **Scorecard**
+- [ ] About page
+- [ ] Favicon
+- [ ] No console errors
+- [ ] No extraneous content
+- [ ] Successful hosting
