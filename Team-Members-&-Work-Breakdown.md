@@ -15,10 +15,12 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 
 ## **Accomplished Before Day** 1
 * Complete MERN Twitter clone - All team members
-* Create wireframes & component planning - Josh
-* Write proposal Readme and planned work for the week - Erica
+* Plan MVPs - All team members
+* Create wireframes, component planning, sample state - Josh
+* Write background, overview, functionality, planned workweek - Erica
 * Build skeleton React site - Cindy
 * Set up database, dreamer auth - Alan
+
 
 ## Day 1 - (12/28/20)
 ### Frontend
@@ -74,6 +76,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 ### Integration
 * Connect threads, follow, like - All team members
 * Finish testing and debugging - All team members
+* Write out technical challenges - All team members
 * Complete production README.md - Erica
 
 
