@@ -7,9 +7,10 @@ Dreamers is a mobile-first web application that allows users to journal their dr
 
 ## Background & Overview
 
-C.S. Lewis once said, “You are never too old to set another goal or to dream a new dream.” But what is a fleeting dream that isn’t shared or connected to others?
+> “You are never too old to set another goal or to dream a new dream.” - C.S. Lewis
 
-“Dreamers” is an app that takes those once-transient nightly experiences and turns them into a new way to connect socially.
+
+“Dreamers” is an app that takes those once-transient nightly experiences and turns them into a new way to connect socially, because, what is a fleeting dream if it isn’t shared or connected to others?
 
 On one side, you will be able to log your daily dreams: the weird, the exciting even the mundane and see if you, by chance, dreamed a similar dream to any of the friends you follow.
 
