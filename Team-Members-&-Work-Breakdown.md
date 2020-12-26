@@ -1,19 +1,23 @@
-[Josh Kohane](https://github.com/joshkohane) - _Frontend Lead_
+# Team Members
 
-[Alan Dai](https://github.com/AlanDai) - _Backend Lead_
+Frontend Lead - [Josh Kohane](https://github.com/joshkohane)
 
-[Cindy Li](https://github.com/cindy803) - _Frontend/Backend Flex_
+Backend Lead - [Alan Dai](https://github.com/AlanDai)
 
-[Erica Thompson](https://github.com/EricaThompson) - _Team Lead_
+Frontend/Backend Flex - [Cindy Li](https://github.com/cindy803)
 
-# Accomplished Before Day 1
+Team Lead - [Erica Thompson](https://github.com/EricaThompson)
+
+# Work Breakdown
+
+## **Accomplished Before Day** 1
 * Complete MERN Twitter clone - All team members
 * Create wireframes & component planning - Josh
 * Write proposal Readme and planned work for the week - Erica
 * Build skeleton React site - Cindy
 * Set up database, dreamer auth - Alan
 
-# Day 1 - (12/28/20)
+## Day 1 - (12/28/20)
 ### Frontend
 * Complete sign up, log in views - Josh 
 * Complete feed of followed Dreamers - Josh & Cindy/Erica
@@ -25,7 +29,7 @@
 * Test sign up, log in, log out, demo user - Cindy/Erica
 
 
-# Day 2 - (12/29/20)
+## Day 2 - (12/29/20)
 ### Frontend
 * Complete tabs for different feeds - Josh & Cindy/Erica
 * Complete modal for dream input - Josh & Cindy/Erica
@@ -36,7 +40,7 @@
 * Connect CRUD dreams - Josh & Alan
 * Test CRUD dreams/tabs - All team members
 
-# Day 3 - (12/30/20)
+## Day 3 - (12/30/20)
 ### Frontend
 * Complete comments on Dreams - Josh & Cindy/Erica
 * Complete self-filling tags - Josh
@@ -47,7 +51,7 @@
 * Connect tags & testing - All team members
 
 
-# Day 4 - (12/31/20)
+## Day 4 - (12/31/20)
 ### Frontend
 * Complete tag search - Josh
 * Start threads - Josh Cindy/Erica
@@ -58,7 +62,7 @@
 * Make seed/demo data for demo user - Cindy/Erica
 * Connect tag search & testing  - All team members
 
-# Weekend - (1/1/21 - 1/4/21)
+## Weekend - (1/1/21 - 1/4/21)
 ### Frontend
 * Complete threads - Josh & Cindy/Erica
 * Refine design/CSS - All team members
