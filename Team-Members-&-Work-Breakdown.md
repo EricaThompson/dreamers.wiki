@@ -8,6 +8,9 @@ Frontend/Backend Flex - [Cindy Li](https://github.com/cindy803)
 
 Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 
+***
+
+
 # Work Breakdown
 
 ## **Accomplished Before Day** 1
