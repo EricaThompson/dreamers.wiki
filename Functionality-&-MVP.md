@@ -69,7 +69,7 @@ _- Ordering by likes_
 ### **7. README** --_(1 Day, 1/3/21)_
 - [ ] Complete README
 
-### **Scorecard**
+### **Scorecard Additional Requirements**
 - [ ] About page
 - [ ] Favicon
 - [ ] No console errors
