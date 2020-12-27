@@ -18,9 +18,10 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Plan MVPs - All team members
 * Create wireframes, component planning, sample state - Josh
 * Write background, overview, functionality, planned workweek - Erica
-* Build skeleton React site - Cindy
+* Build skeleton React site and setup database - Cindy
 * Create GitHub repo and deploy site to Heroku - Erica
-* Set up database, dreamer auth - Alan
+* Set up dreamer auth - Alan
+* Add favicon - Josh
 
 
 ## Day 1 - (12/28/20)
