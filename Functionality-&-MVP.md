@@ -71,7 +71,7 @@ _- Ordering by likes_
 
 ### **Scorecard Additional Requirements**
 - [ ] About page
-- [ ] Favicon
+- [x] Favicon
 - [ ] No console errors
 - [ ] No extraneous content
-- [ ] Successful hosting
+- [x] Successful hosting
