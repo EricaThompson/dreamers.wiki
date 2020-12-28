@@ -1,6 +1,8 @@
 ## Frontend Routes & Components
 
 * `/`
+  * `Splash/Landing Page`
+* `/feed/`
   * `Feed`
     * `DreamsIndexItem`
   * `NavBar`
