@@ -2,15 +2,15 @@
 
 * `/`
   * `Splash/Landing Page`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/feed/`
   * `Feed`
     * `DreamsIndexItem`
   * `NavBar`
     * `Dream Mode btn/Goal Mode btn/Profile`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
 * `/dreams`
   * `DreamsFeed`
     * `DreamsIndexItem`
