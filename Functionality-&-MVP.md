@@ -9,21 +9,21 @@ Dreamers app will be able to register for a new account, log in to that account,
 
 ### **1. Dreamer Authentication** --_(1 Day Backend, 12/28/20)_
 
-- [ ] Sign up, log in, log out
+- [x] Sign up, log in, log out
 - [x] Demo dreamer log in
 
 ### **2. Dreamer interface** --_(1.5 Day Frontend, 12/29/20)_
 
-- [ ] Feed of followed dreamers - _1 Day Frontend_
-    - [ ] Tabs for different feeds (dreams/goals/all)
-- [ ] Modal for new dream input - _1/2 Day Frontend_
+- [x] Feed of followed dreamers - _1 Day Frontend_
+    - [x] Tabs for different feeds (dreams/goals/all)
+- [x] Modal for new dream input - _1/2 Day Frontend_
 
 _Bonus_
 _- Dream mode / Goal Mode_
 
 ### **3. CRUD Dreams** --_(2.5 Days Backend, 12/30/20, 1 Day Frontend, 12/30/20)_
 
-- [ ] Create, Read, Update, Delete Dreams - _1.5 Day Backend_
+- [x] Create, Read, Update, Delete Dreams - _1.5 Day Backend_
 - [ ] Comments on Dreams - _1/2 Day Backend, 1/2 Day Frontend_
 - [ ] Tagging (self-filling tags) - _1/2 Day Backend, 1/2 Day Frontend_
 
@@ -35,7 +35,7 @@ _- Tagging bonus:_
 
 ### **4. Search** --_(1 Day Backend, 12/31/20, 1 Day Frontend, 12/31/20)_
 
-- [ ] Subject search (Dreams/Goals/Friends) - _1/2 Day Backend, 1/2 Day Frontend_
+- [ ] Subject search (Dreams/Goals/Friends) - _1/2 Day Backend, - [x] 1/2 Day Frontend_
 - [ ] Tag search - _1/2 Day Backend, 1/2 Day Frontend_
 
 _Bonus_
@@ -70,7 +70,7 @@ _- Ordering by likes_
 - [ ] Complete README
 
 ### **Scorecard Additional Requirements**
-- [ ] About page
+- [x] About page
 - [x] Favicon
 - [ ] No console errors
 - [ ] No extraneous content
