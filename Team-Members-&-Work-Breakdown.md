@@ -27,7 +27,8 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 ## Day 1 - (12/28/20)
 ### Frontend
 * Complete sign up, log in views - Josh 
-* Complete feed of followed Dreamers - Josh & Cindy/Erica
+* Complete feed of followed Dreamers - Josh
+* Start nav bar - Erica
 ### Backend
 * Start CRUD Dreams - Alan
 ### Integration
@@ -38,18 +39,21 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 
 ## Day 2 - (12/29/20)
 ### Frontend
-* Complete tabs for different feeds - Josh & Cindy/Erica
-* Complete modal for dream input - Josh & Cindy/Erica
+* Complete tabs for different feeds - Josh
+* Complete modal for dream input - Josh
+* Add about page - Erica 
+* Complete nav bar - Erica
 ### Backend
-* Finish CRUD dreams - Alan & Cindy/Erica
-* Start CRUD Comments - Alan & Cindy/Erica
+* Finish CRUD dreams - Alan & Cindy
+* Start CRUD Comments - Alan & Cindy
 ### Integration
 * Connect CRUD dreams - Josh & Alan
-* Test CRUD dreams/tabs - All team members
+* Test CRUD dreams - Cindy
+
 
 ## Day 3 - (12/30/20)
 ### Frontend
-* Complete comments on Dreams - Josh & Cindy/Erica
+* Complete comments on Dreams - Josh 
 * Complete self-filling tags - Josh
 ### Backend
 * Complete self-filling tags - Alan & Cindy/Erica
