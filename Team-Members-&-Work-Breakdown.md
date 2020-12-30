@@ -30,7 +30,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Complete feed of followed Dreamers - Josh
 * Start nav bar - Erica
 ### Backend
-* Start CRUD Dreams - Alan
+* Start CRUD Dreams - Alan & Cindy
 ### Integration
 * Connect user auth to frontend - All team members
 * Connect React app to database - All team members
@@ -44,6 +44,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Add about page - Erica 
 * Complete nav bar - Erica
 ### Backend
+* Start CRUD dream redux cycle - Alan & Cindy
 * Finish CRUD dreams - Alan & Cindy
 * Start CRUD Comments - Alan & Cindy
 ### Integration
