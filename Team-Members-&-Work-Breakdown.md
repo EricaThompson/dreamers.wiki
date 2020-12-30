@@ -41,6 +41,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 ### Frontend
 * Complete tabs for different feeds - Josh
 * Complete modal for dream input - Josh
+* Feed component - Josh
 * Add about page - Erica 
 * Complete nav bar - Erica
 ### Backend
@@ -50,6 +51,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 ### Integration
 * Connect CRUD dreams - Josh & Alan
 * Test CRUD dreams - Cindy
+* Test CRUD comment - Cindy
 
 
 ## Day 3 - (12/30/20)
@@ -57,6 +59,7 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Complete comments on Dreams - Josh 
 * Complete self-filling tags - Josh
 ### Backend
+* Dream reducers - Josh
 * Complete self-filling tags - Alan & Cindy/Erica
 * Complete subject search - Alan
 ### Integration
