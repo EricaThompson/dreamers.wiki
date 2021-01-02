@@ -57,6 +57,8 @@ _- Single tag_
     _- Multiple child comments_
     _- Infinite scroll_
 
+##Bonus
+
 ### **6. Follow, like.** --_(1/2 Day Backend 1/2/21, 1/2 Day Frontend 1/3/21)_
 
 Dreamers can follow each other, like each other's dreams/goals
