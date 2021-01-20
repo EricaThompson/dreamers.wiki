@@ -20,4 +20,4 @@ On the other side, maybe you want to log another type of dream, your daily, mont
 * Build a database for our users, their dreams, and their goals.
 * Create a mobile-first web app as the interface for our users.
 * Include search functionality to connect our users.
-* Allow users to separate their views between viewing only dreams, only goals, and a view that will show them all. 
+* Allow users to separate their views between viewing only dreams, only goals, a friend view, and a view that will show them all. 
