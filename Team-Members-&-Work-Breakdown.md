@@ -46,10 +46,10 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Complete nav bar - Erica
 ### Backend
 * Start CRUD dream redux cycle - Alan & Cindy
-* Finish CRUD dreams - Alan & Cindy
+* Finish CRUD dreams - All team members
 * Start CRUD Comments - Alan & Cindy
 ### Integration
-* Connect CRUD dreams - Josh & Alan
+* Connect CRUD dreams - All team members
 * Test CRUD dreams - Cindy
 * Test CRUD comment - Cindy
 
@@ -60,8 +60,8 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Complete self-filling tags - Josh
 ### Backend
 * Dream reducers - Josh
-* Complete self-filling tags - Alan & Cindy/Erica
-* Complete subject search - Alan
+* Complete self-filling tags - Alan & Cindy
+* Complete subject search - All team members
 ### Integration
 * Connect tags & testing - All team members
 
@@ -71,18 +71,17 @@ Team Lead - [Erica Thompson](https://github.com/EricaThompson)
 * Complete tag search - Josh
 * Start threads - Josh Cindy/Erica
 ### Backend
-* Complete tag search - Alan
-* Complete threads - Alan & Cindy/Erica
+* Complete tag search - Alan/Cindy/Josh
+* Complete threads - Alan & Cindy
 ### Integration
-* Make seed/demo data for demo user - Cindy/Erica
+* Make seed/demo data for demo user - Cindy
 * Connect tag search & testing  - All team members
 
 ## Weekend - (1/1/21 - 1/4/21)
 ### Frontend
-* Complete threads - Josh & Cindy/Erica
-* Refine design/CSS - All team members
+* Complete threads - Josh
 ### Backend
-* Follow, like - Alan & Cindy/Erica
+* Follow, like - All team members
 ### Integration
 * Connect threads, follow, like - All team members
 * Finish testing and debugging - All team members
