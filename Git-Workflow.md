@@ -72,4 +72,4 @@ git branch -d feature-branch-name-that-was-approved
 - *Please make the commit message very descriptive and commit for every small piece added/completed or every 15 minutes, whichever makes more sense for more complex items.*
 - *When you add your EOD commit, please add the next thing you were about to do to the commit message.*
 - *Please do not work on the same branch on different machines as any other person as that's nearly a sure way to get merge conflicts. Instead, I think we should share a live session on the same branch, as needed for collaboration.*
-- *Link to open.aA.io 'Git Workflow' page [https://open.appacademy.io/learn/swe-in-person/mern-stack-curriculum/git-workflow](https://open.appacademy.io/learn/swe-in-person/mern-stack-curriculum/git-workflow).*
+- *Main Source: [a/A Git Workflow](https://open.appacademy.io/learn/swe-in-person/mern-stack-curriculum/git-workflow).*
